@@ -170,6 +170,24 @@ def main():
     fm, body = parts[1], parts[2]
     db = json.load(open(a.db))
 
+    # --- quoted frontmatter scalars must be valid YAML ---
+    # An apostrophe inside a single-quoted value ('children's ears') ends the
+    # string early and breaks `yarn build`; YAML escapes it as ''. Caught by the
+    # build, not the gate, on fireworks-and-tinnitus (2026-12-01).
+    bad_quotes = []
+    for ln in fm.splitlines():
+        m = re.match(r"""^\s*(?:-\s+)?\w+:\s*(['"])(.*)\1\s*$""", ln)
+        if not m:
+            continue
+        q, inner = m.group(1), m.group(2)
+        if q == "'" and "'" in inner.replace("''", ""):
+            bad_quotes.append(ln.strip()[:70])
+        if q == '"' and re.search(r'(?<!\\)"', inner):
+            bad_quotes.append(ln.strip()[:70])
+    record(FAIL if bad_quotes else PASS, "frontmatter quoting",
+           ("unescaped quote (use '' inside '...'): " + " | ".join(bad_quotes))
+           if bad_quotes else "ok")
+
     # --- word count ---
     words = len(re.findall(r"\b[\w'-]+\b",
                            re.sub(r"<[^>]+>|!\[.*?\]\(.*?\)", "", body)))

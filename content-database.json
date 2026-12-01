@@ -383,6 +383,10 @@
     "can-a-cold-cause-tinnitus": {
       "slug": "can-a-cold-cause-tinnitus",
       "title": "Can a Cold Cause Tinnitus?"
+    },
+    "fireworks-and-tinnitus": {
+      "slug": "fireworks-and-tinnitus",
+      "title": "Fireworks and Tinnitus"
     }
   },
   "zen": {
@@ -425,7 +429,7 @@
   },
   "aliases": {},
   "next_orders": {
-    "blog": 49,
+    "blog": 50,
     "zen": 1
   }
 }

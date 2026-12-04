@@ -387,6 +387,10 @@
     "fireworks-and-tinnitus": {
       "slug": "fireworks-and-tinnitus",
       "title": "Fireworks and Tinnitus"
+    },
+    "eustachian-tube-and-tinnitus": {
+      "slug": "eustachian-tube-and-tinnitus",
+      "title": "Eustachian Tube and Tinnitus"
     }
   },
   "zen": {
@@ -429,7 +433,7 @@
   },
   "aliases": {},
   "next_orders": {
-    "blog": 50,
+    "blog": 51,
     "zen": 1
   }
 }

@@ -391,6 +391,10 @@
     "eustachian-tube-and-tinnitus": {
       "slug": "eustachian-tube-and-tinnitus",
       "title": "Eustachian Tube and Tinnitus"
+    },
+    "clicking-sound-in-ear": {
+      "slug": "clicking-sound-in-ear",
+      "title": "Clicking Sound in Ear"
     }
   },
   "zen": {
@@ -433,7 +437,7 @@
   },
   "aliases": {},
   "next_orders": {
-    "blog": 51,
+    "blog": 52,
     "zen": 1
   }
 }

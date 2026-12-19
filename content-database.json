@@ -395,6 +395,10 @@
     "clicking-sound-in-ear": {
       "slug": "clicking-sound-in-ear",
       "title": "Clicking Sound in Ear"
+    },
+    "iron-deficiency-and-tinnitus": {
+      "slug": "iron-deficiency-and-tinnitus",
+      "title": "Iron Deficiency and Tinnitus"
     }
   },
   "zen": {
@@ -437,7 +441,7 @@
   },
   "aliases": {},
   "next_orders": {
-    "blog": 52,
+    "blog": 53,
     "zen": 1
   }
 }

@@ -399,6 +399,10 @@
     "iron-deficiency-and-tinnitus": {
       "slug": "iron-deficiency-and-tinnitus",
       "title": "Iron Deficiency and Tinnitus"
+    },
+    "vitamin-d-and-tinnitus": {
+      "slug": "vitamin-d-and-tinnitus",
+      "title": "Vitamin D and Tinnitus"
     }
   },
   "zen": {
@@ -441,7 +445,7 @@
   },
   "aliases": {},
   "next_orders": {
-    "blog": 53,
+    "blog": 54,
     "zen": 1
   }
 }

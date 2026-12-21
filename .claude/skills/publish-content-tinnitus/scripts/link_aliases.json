@@ -510,5 +510,9 @@
   "/blog/iron-deficiency-and-tinnitus": {
     "phrases": ["iron deficiency anemia", "iron deficiency", "low iron", "anemia"],
     "not_preceded_by": ["pernicious", "Pernicious"]
+  },
+  "/blog/vitamin-d-and-tinnitus": {
+    "phrases": ["vitamin D deficiency", "low vitamin D", "vitamin D3", "vitamin D"],
+    "ci": false
   }
 }

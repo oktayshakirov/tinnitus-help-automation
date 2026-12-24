@@ -31,11 +31,13 @@ their sources before anything is staged.
 
 | Path | Contents |
 |---|---|
-| `.claude/skills/publish-content-tinnitus/` | The agent skill: the full run, the quality gate and the image picker |
 | `post_guidelines.md` | House style and structure for posts |
 | `content-database.json` | The index of everything published, used for topic gaps and link validation |
 | `content/`, `images/` | Generated articles and images, before they are copied into the site repo |
 | `*.json` (root) | Committed snapshots of the n8n workflows |
+
+The agent skill that runs all of this, with its quality gate and image picker, is
+kept in a private repo.
 
 ### n8n workflows
 
@@ -56,8 +58,7 @@ This pipeline shares one n8n instance with
 which holds the n8n and Pexels API keys. It expects that repo and the site repo
 (`tinnitus-blog/`) to be checked out next to this one.
 
-The videos for the site come from
-[video-edit-automation](https://github.com/oktayshakirov/video-edit-automation).
+The videos for the site come from a separate, private pipeline.
 
 ## Author
 

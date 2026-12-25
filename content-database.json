@@ -403,6 +403,10 @@
     "vitamin-d-and-tinnitus": {
       "slug": "vitamin-d-and-tinnitus",
       "title": "Vitamin D and Tinnitus"
+    },
+    "sleep-apnea-and-tinnitus": {
+      "slug": "sleep-apnea-and-tinnitus",
+      "title": "Sleep Apnea and Tinnitus"
     }
   },
   "zen": {
@@ -445,7 +449,7 @@
   },
   "aliases": {},
   "next_orders": {
-    "blog": 54,
+    "blog": 55,
     "zen": 1
   }
 }
